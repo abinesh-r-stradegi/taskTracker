@@ -1,0 +1,167 @@
+[
+  {
+    "id": "seed-2",
+    "sno": 2,
+    "item": "W-1 |SCM - Workforce Hub — Period filter",
+    "description": "Fix the earliest selectable date at the go-live date (24 Nov 2026 in the call) and make it uneditable, so earlier dates such as 23 Nov 2026 cannot be chosen. Users can still pick a later start date, for example 1 Jan next year. Applies to all metrics on the page except the Subcontractor Summary. Timing: Before go-live (Sabarish asked for this before launch).",
+    "startDate": "",
+    "endDate": "2026-11-24",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-3",
+    "sno": 3,
+    "item": "W-2  | Workforce Hub — Employee Registration Status section",
+    "description": "Rename the section \"Request Status\"  as \"Portal Request Status\" and the tiles as  \"Total Requests\", \"In Progress Requests\" and \"Completed Requests\". Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-4",
+    "sno": 4,
+    "item": "W-3 |Workforce Hub — Section headings",
+    "description": "Rename to \"In Progress Request Pipeline\" and \"Completed Request Status\". Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-6",
+    "sno": 6,
+    "item": "W-5 | Workforce Hub — Stakeholders Pending Actions section",
+    "description": "Keep it and move it up, directly below the stakeholder tiles and above Completed Request Status, so that Completed is the last section. Timing: This week's release (a layout change; Sabarish expects it to take a few days).",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-7",
+    "sno": 7,
+    "item": "E-1 | Employee Directory — Summary tiles: Total Workforce and Active",
+    "description": "Retitle them \"Total Workforce Registered\" (historical) and \"Active Registration\"",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-8",
+    "sno": 8,
+    "item": "E-2 | Employee Directory — Summary tile: Inactive",
+    "description": "Show Inactive as 2,308 so it matches the Workforce Hub (Sabarish suggested the title \"Inactive Registration\"). Show terminated records (Terminated and Terminated with Ban) in a separate tile, for example \"Terminated Registrations\", with the remaining count (about 19,028, which is 21,336 less 2,308). Timing: This week's release. Terminated count is provisional and requires confirmation.",
+    "startDate": "",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-9",
+    "sno": 9,
+    "item": "E-3 | Employee Directory — Active tile",
+    "description": "Remove the \"16% of total\" text. Remove the Sub text across the all the KPI tiles . Expect the days expiring details KPIs",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-10",
+    "sno": 10,
+    "item": "E-4 | Employee Directory — Hide hiring readiness tiles",
+    "description": "Hiring Readiness  Should be removed from the both subcon , scm employee directory",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-12",
+    "sno": 12,
+    "item": "E-5 | Employee Directory — Employee table columns",
+    "description": "Add a Department column , Department filter  in employee directory",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-13",
+    "sno": 13,
+    "item": "E-6 | Employee Directory — Employee table scrolling",
+    "description": "Add a horizontal scroll bar at the top of the table as well. Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-14",
+    "sno": 14,
+    "item": "E-7 | Employee Directory — Column \"Gate Pass No\"",
+    "description": "Relabel the column \"SCMS Employee ID\" (a display-name change only). Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-18",
+    "sno": 18,
+    "item": "E-10 | Employee Directory — Export to Excel",
+    "description": "Allow the entire employee list to be downloaded in the master-file layout Sabarish uses. Intech is already working on this. Timing: In progress.",
+    "startDate": "",
+    "endDate": "",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-19",
+    "sno": 19,
+    "item": "Q-1 | Quota Management — Utilization figures, whole screen",
+    "description": "Remove all utilization percentages and bars. The business does not want companies described as under- or over-utilised; the screen should show only the quota each company is eligible for and the actual counts. Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-20",
+    "sno": 20,
+    "item": "Q-2 | Quota Management — Company row: \"Total Allocation\" label",
+    "description": "Replace \"Total Allocation\" with the real visa type: \"Own Visa\" next to the DDWD Visa figure, and \"DDWD Visa\" next to the Subcontractor Own Visa figure. Timing: This week's release.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-27",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  },
+  {
+    "id": "seed-29",
+    "sno": 29,
+    "item": "Employee Directory — Improve loading time",
+    "description": "Improve the loading time of the application . Takes much time to load 25k+ records",
+    "startDate": "",
+    "endDate": "",
+    "status": "Completed",
+    "devResource": "Abinesh",
+    "testStatus": ""
+  }
+]
